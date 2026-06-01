@@ -1,0 +1,18 @@
+﻿{
+    "schemaVersion":  "repo-map-artifact-branch/v1",
+    "repo":  "sriharshaguthikonda/windows-text-to-speech",
+    "generatedAt":  "2026-06-01T06:12:50.6090718Z",
+    "source":  "Repo_maps GitHub footprint publish runner",
+    "publishBranch":  "repo-intel-artifacts",
+    "mapCount":  1,
+    "totalBytes":  346101,
+    "maps":  [
+                 {
+                     "name":  "main",
+                     "ref":  "refs/remotes/origin/main",
+                     "commit":  "d7bdad9445079fcf844df288c62671f434f1378b",
+                     "path":  ".repo-intel/branches/remote-origin/main__d7bdad944507/repo-map-full.json",
+                     "bytes":  342845
+                 }
+             ]
+}
